@@ -1,0 +1,38 @@
+{
+  "slug": "ecommerce-product-video-clipper",
+  "product_name": "Zanpath TikTok-to-Amazon Video Resizer",
+  "product_name_zh": "Zanpath TikTok 转亚马逊带货视频工具",
+  "category": "Video / E-Commerce",
+  "version": "1.1.0",
+  "exe_name": "ZanpathVideoResizer.exe",
+  "exe_size_bytes": 56281736,
+  "exe_size_mb": 53.67,
+  "exe_sha256": "A173456F77D3C0CF128B1ABAEF7C46437A9BE7C6FBB1CD221FA896A10B82ED1C",
+  "r2_download_url": "https://dl.zanpath.com/tools/ecommerce-product-video-clipper/ZanpathVideoResizer.exe",
+  "pricing": {
+    "one_time_usd": 29.0,
+    "monthly_usd": 9.9,
+    "trial": "3 full-featured free runs; 4th run unlocks in-app via Zanpath Tools Pro Pass License Key"
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "install_note": "No installation required — double-click to run",
+  "topics": [
+    "video-resizer",
+    "ecommerce-tools",
+    "amazon-seller",
+    "shopify-tools",
+    "ffmpeg-gui",
+    "windows-portable",
+    "offline-tool"
+  ]
+}
