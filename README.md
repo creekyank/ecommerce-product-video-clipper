@@ -6,8 +6,8 @@ Built-in FFmpeg engine converts vertical TikTok/UGC videos to 1:1 Amazon/Shopify
 
 ## Direct Portable Download
 
-- **Download**: [ZanpathVideoResizer.exe (53.67 MB)](https://dl.zanpath.com/tools/ecommerce-product-video-clipper/ZanpathVideoResizer.exe)
-- **SHA256**: `A173456F77D3C0CF128B1ABAEF7C46437A9BE7C6FBB1CD221FA896A10B82ED1C`
+- **Download**: [ZanpathVideoResizer.exe (53.8 MB)](https://dl.zanpath.com/tools/ecommerce-product-video-clipper/ZanpathVideoResizer.exe)
+- **SHA256**: `A1C741F388566A2B878775266BAF5EB534C0D4382E86623D1DF908904F22F9FF`
 - **Trial & License**: 3 full-featured free runs; unlock unlimited runs in-place ($29.00 one-time or $9.90/mo).
 - **Languages**: 9 international languages (`EN / ES / PT / FR / DE / IT / ID / JA / KO`).
 - **Portal**: https://tools.zanpath.com/
